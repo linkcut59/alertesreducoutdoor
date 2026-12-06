@@ -41,7 +41,8 @@
   "pct": 44,
   "reason": "Remise affichée par le site",
   "date": "2026-10-04T20:05+00:00",
-  "active": true,
-  "label": "Alltricks - Promos Salomon"
+  "active": false,
+  "label": "Alltricks - Promos Salomon",
+  "ended": "2026-12-06T17:56+00:00"
  }
 ]
