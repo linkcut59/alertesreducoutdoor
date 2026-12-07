@@ -6830,7 +6830,7 @@
    ],
    [
     "2026-12-07",
-    123.0
+    121.0
    ]
   ],
   "image": "https://product-cdn.alltricks.com/merch/978/640978/2640978/5321374.jpg"
@@ -8554,7 +8554,7 @@
    ],
    [
     "2026-12-07",
-    155.0
+    154.0
    ]
   ],
   "image": "https://product-cdn.alltricks.com/merch/853/709853/2709853/5473693.jpg"
@@ -8931,9 +8931,13 @@
    [
     "2026-10-16",
     149.9
+   ],
+   [
+    "2026-12-07",
+    138.0
    ]
   ],
-  "image": "https://product-cdn-frz.alltricks.com/merch/829/812829/2812829/5859495"
+  "image": "https://product-cdn.alltricks.com/merch/829/812829/2812829/5859495.jpg"
  },
  "Alltricks:1be0bcf3f3ca": {
   "name": "Chaussures Trail Salomon XA Pro 3D V9 Rose Femme",
@@ -10219,9 +10223,13 @@
    [
     "2026-10-21",
     125.0
+   ],
+   [
+    "2026-12-07",
+    125.0
    ]
   ],
-  "image": "https://product-cdn-frz.alltricks.com/merch/984/828984/2828984/5973700"
+  "image": "https://product-cdn.alltricks.com/merch/984/828984/2828984/5973700.jpg"
  },
  "Alltricks:6d2094cdf451": {
   "name": "Chaussures Trail Salomon XA Pro 3D v9 GTX Noir/Vert/Violet Femme",
@@ -16642,7 +16650,7 @@
    ],
    [
     "2026-12-07",
-    193.0
+    191.0
    ]
   ],
   "image": "https://product-cdn.alltricks.com/merch/97/447097/2447097/4682740.jpg"
@@ -16674,7 +16682,7 @@
    ],
    [
     "2026-12-07",
-    131.0
+    130.0
    ]
   ],
   "image": "https://product-cdn.alltricks.com/merch/703/517703/2517703/4956247.jpg"
@@ -16690,7 +16698,7 @@
    ],
    [
     "2026-12-07",
-    89.0
+    88.0
    ]
   ],
   "image": "https://product-cdn.alltricks.com/merch/735/517735/2517735/4959390.jpg"
@@ -16770,7 +16778,7 @@
    ],
    [
     "2026-12-07",
-    161.0
+    160.0
    ]
   ],
   "image": "https://product-cdn.alltricks.com/merch/854/709854/2709854/5473443.jpg"
@@ -16802,9 +16810,33 @@
    ],
    [
     "2026-12-07",
-    135.0
+    133.0
    ]
   ],
   "image": "https://product-cdn.alltricks.com/merch/998/813998/2813998/5863357.jpg"
+ },
+ "Alltricks:f270f4f68a69": {
+  "name": "Chaussures de Trail Salomon Speedcross 6 Gore-Tex Bleu/Gris",
+  "url": "https://www.alltricks.fr/F-11912-chaussures-running/P-2590573-chaussures_de_trail_salomon_speedcross_6_gore_tex_bleu_gris",
+  "shop": "Alltricks",
+  "points": [
+   [
+    "2026-12-07",
+    161.0
+   ]
+  ],
+  "image": "https://product-cdn.alltricks.com/merch/706/517706/2517706/4956266.jpg"
+ },
+ "Alltricks:742cc183e17b": {
+  "name": "Chaussures Running Salomon Aero Glide 3 Bleu Homme",
+  "url": "https://www.alltricks.fr/F-11912-chaussures-running/P-2977985-chaussures_running_salomon_aero_glide_3_bleu_homme",
+  "shop": "Alltricks",
+  "points": [
+   [
+    "2026-12-07",
+    151.0
+   ]
+  ],
+  "image": "https://product-cdn.alltricks.com/merch/5/829005/2829005/6108010.jpg"
  }
 }
