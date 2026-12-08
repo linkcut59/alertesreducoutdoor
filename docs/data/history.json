@@ -7295,6 +7295,10 @@
    [
     "2026-12-07",
     117.0
+   ],
+   [
+    "2026-12-08",
+    121.0
    ]
   ],
   "image": "https://product-cdn.alltricks.com/merch/905/813905/2813905/5862743.jpg"
@@ -7463,6 +7467,10 @@
    [
     "2026-12-07",
     137.0
+   ],
+   [
+    "2026-12-08",
+    139.0
    ]
   ],
   "image": "https://product-cdn.alltricks.com/merch/992/828992/2828992/5974198.jpg"
@@ -9047,9 +9055,13 @@
    [
     "2026-10-21",
     142.0
+   ],
+   [
+    "2026-12-08",
+    139.0
    ]
   ],
-  "image": "https://product-cdn-frz.alltricks.com/merch/810/812810/2812810/5859393"
+  "image": "https://product-cdn.alltricks.com/merch/810/812810/2812810/5859393.jpg"
  },
  "Alltricks:5194eebe5c8b": {
   "name": "Short 2-en-1 Salomon Sense Aero Trail 5in Noir Homme",
@@ -16695,6 +16707,10 @@
    [
     "2026-12-07",
     121.0
+   ],
+   [
+    "2026-12-08",
+    121.0
    ]
   ],
   "image": "https://product-cdn.alltricks.com/merch/836/709836/2709836/5536075.jpg"
@@ -16851,6 +16867,10 @@
    [
     "2026-12-07",
     154.0
+   ],
+   [
+    "2026-12-08",
+    153.0
    ]
   ],
   "image": "https://product-cdn.alltricks.com/merch/823/709823/2709823/5535170.jpg"
@@ -16946,5 +16966,17 @@
    ]
   ],
   "image": "https://product-cdn.alltricks.com/merch/5/829005/2829005/6108010.jpg"
+ },
+ "Alltricks:b30ae360fb2f": {
+  "name": "Chaussures Trail Salomon XA Pro 3D V9 Bleu Kaki Homme",
+  "url": "https://www.alltricks.fr/F-11912-chaussures-running/P-2762269-chaussures_trail_salomon_xa_pro_3d_v9_bleu_kaki_homme",
+  "shop": "Alltricks",
+  "points": [
+   [
+    "2026-12-08",
+    124.0
+   ]
+  ],
+  "image": "https://product-cdn.alltricks.com/merch/990/640990/2640990/5321443.jpg"
  }
 }
