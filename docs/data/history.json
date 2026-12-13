@@ -6479,6 +6479,10 @@
    [
     "2026-12-11",
     108.0
+   ],
+   [
+    "2026-12-13",
+    122.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/133/447133/2447133/4683008.jpg"
@@ -6950,7 +6954,7 @@
    ],
    [
     "2026-12-13",
-    122.0
+    121.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/978/640978/2640978/5321374.jpg"
@@ -8767,9 +8771,13 @@
    [
     "2026-12-09",
     155.0
+   ],
+   [
+    "2026-12-13",
+    154.0
    ]
   ],
-  "image": "https://product-cdn.alltricks.com/merch/853/709853/2709853/5473693.jpg"
+  "image": "https://product.alltricks.com/merch/853/709853/2709853/5473693.jpg"
  },
  "Alltricks:6ff9fe535a2b": {
   "name": "Salomon Phantasm Violet Femme",
@@ -15246,7 +15254,7 @@
    ],
    [
     "2026-12-13",
-    130.0
+    129.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/133/936133/2936133/6322319.jpg"
@@ -17035,9 +17043,13 @@
    [
     "2026-12-09",
     121.0
+   ],
+   [
+    "2026-12-13",
+    119.0
    ]
   ],
-  "image": "https://product-cdn.alltricks.com/merch/836/709836/2709836/5536075.jpg"
+  "image": "https://product.alltricks.com/merch/836/709836/2709836/5536075.jpg"
  },
  "Alltricks:625298cf4040": {
   "name": "Chaussures de Randonnée Salomon Quest 4 GTX Marron Noir Homme",
@@ -17074,7 +17086,7 @@
    ],
    [
     "2026-12-13",
-    192.0
+    190.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/97/447097/2447097/4682740.jpg"
@@ -17114,7 +17126,7 @@
    ],
    [
     "2026-12-13",
-    119.0
+    114.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/134/447134/2447134/4683023.jpg"
@@ -17346,7 +17358,7 @@
    ],
    [
     "2026-12-13",
-    139.0
+    137.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/823/709823/2709823/5535170.jpg"
@@ -17462,6 +17474,10 @@
    ],
    [
     "2026-12-11",
+    161.0
+   ],
+   [
+    "2026-12-13",
     161.0
    ]
   ],
@@ -17614,5 +17630,17 @@
    ]
   ],
   "image": "https://product.alltricks.com/merch/689/517689/2517689/4956201.jpg"
+ },
+ "Alltricks:f4fef61da7ea": {
+  "name": "Veste Imperméable Salomon Bonatti Trail Noir Homme",
+  "url": "https://www.alltricks.fr/F-32744-textile-hauts/P-2762904-veste_impermeable_salomon_bonatti_trail_noir_homme",
+  "shop": "Alltricks",
+  "points": [
+   [
+    "2026-12-13",
+    217.0
+   ]
+  ],
+  "image": "https://product.alltricks.com/merch/62/641062/2641062/5861047.jpg"
  }
 }
