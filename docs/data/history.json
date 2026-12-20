@@ -6562,7 +6562,7 @@
    ],
    [
     "2026-12-20",
-    115.0
+    114.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/133/447133/2447133/4683008.jpg"
@@ -7842,7 +7842,7 @@
    ],
    [
     "2026-12-20",
-    150.0
+    143.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/992/828992/2828992/5974198.jpg"
@@ -9039,6 +9039,10 @@
    [
     "2026-12-18",
     155.0
+   ],
+   [
+    "2026-12-20",
+    153.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/853/709853/2709853/5473693.jpg"
@@ -9463,6 +9467,10 @@
    [
     "2026-12-18",
     141.0
+   ],
+   [
+    "2026-12-20",
+    141.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/137/447137/2447137/4683040.jpg"
@@ -9534,7 +9542,7 @@
    ],
    [
     "2026-12-20",
-    130.0
+    129.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/829/812829/2812829/5859495.jpg"
@@ -17666,7 +17674,7 @@
    ],
    [
     "2026-12-20",
-    119.0
+    118.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/134/447134/2447134/4683023.jpg"
@@ -18262,7 +18270,7 @@
    ],
    [
     "2026-12-20",
-    144.0
+    143.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/5/829005/2829005/6108010.jpg"
@@ -18442,5 +18450,17 @@
    ]
   ],
   "image": "https://product.alltricks.com/merch/62/641062/2641062/5861047.jpg"
+ },
+ "Alltricks:0d2edc624a5d": {
+  "name": "Chaussures de Randonnée Salomon X Ultra 360 GTX Gris/Jaune Homme",
+  "url": "https://www.alltricks.fr/F-245939-chaussures-outdoor/P-2933204-chaussures_de_randonnee_salomon_x_ultra_360_gtx_gris_jaune_homme",
+  "shop": "Alltricks",
+  "points": [
+   [
+    "2026-12-20",
+    117.0
+   ]
+  ],
+  "image": "https://product.alltricks.com/merch/11/814011/2814011/5863936.jpg"
  }
 }
