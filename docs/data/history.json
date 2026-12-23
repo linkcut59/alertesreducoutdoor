@@ -6334,7 +6334,7 @@
    ],
    [
     "2026-12-23",
-    67.0
+    63.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/210/339210/2339210/4352473.jpg"
@@ -9146,7 +9146,7 @@
    ],
    [
     "2026-12-23",
-    155.0
+    154.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/853/709853/2709853/5473693.jpg"
@@ -11007,6 +11007,10 @@
    [
     "2026-12-21",
     126.0
+   ],
+   [
+    "2026-12-23",
+    124.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/984/828984/2828984/5973700.jpg"
@@ -14859,9 +14863,13 @@
    [
     "2026-11-04",
     127.99
+   ],
+   [
+    "2026-12-23",
+    106.0
    ]
   ],
-  "image": "https://product-cdn-frz.alltricks.com/medium/807/812807/2812807/5859370"
+  "image": "https://product.alltricks.com/merch/807/812807/2812807/5859370.jpg"
  },
  "Alltricks:f962fc598b4f": {
   "name": "Chaussures de Randonnée Salomon X Ultra 5 GTX Noir/Gris Homme",
@@ -17910,7 +17918,7 @@
    ],
    [
     "2026-12-23",
-    117.0
+    115.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/134/447134/2447134/4683023.jpg"
@@ -18258,7 +18266,7 @@
    ],
    [
     "2026-12-23",
-    89.0
+    87.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/831/709831/2709831/5536720.jpg"
@@ -18794,5 +18802,17 @@
    ]
   ],
   "image": "https://product.alltricks.com/merch/11/814011/2814011/5863936.jpg"
+ },
+ "Alltricks:67cd560a706a": {
+  "name": "Chaussures Trail Salomon Pulsar Rose/Marron Femme",
+  "url": "https://www.alltricks.fr/F-11912-chaussures-running/P-3119739-chaussures_trail_salomon_pulsar_rose_marron_femme",
+  "shop": "Alltricks",
+  "points": [
+   [
+    "2026-12-23",
+    121.0
+   ]
+  ],
+  "image": "https://product.alltricks.com/merch/404/939404/2939404/6468170.jpg"
  }
 }
