@@ -6338,7 +6338,7 @@
    ],
    [
     "2026-12-24",
-    63.0
+    62.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/210/339210/2339210/4352473.jpg"
@@ -7186,7 +7186,7 @@
    ],
    [
     "2026-12-24",
-    131.0
+    128.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/978/640978/2640978/5321374.jpg"
@@ -7942,7 +7942,7 @@
    ],
    [
     "2026-12-24",
-    146.0
+    145.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/992/828992/2828992/5974198.jpg"
@@ -9174,7 +9174,7 @@
    ],
    [
     "2026-12-24",
-    154.0
+    153.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/853/709853/2709853/5473693.jpg"
@@ -9631,6 +9631,10 @@
    [
     "2026-12-23",
     140.0
+   ],
+   [
+    "2026-12-24",
+    142.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/137/447137/2447137/4683040.jpg"
@@ -9718,7 +9722,7 @@
    ],
    [
     "2026-12-24",
-    130.0
+    129.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/829/812829/2812829/5859495.jpg"
@@ -10079,9 +10083,13 @@
    [
     "2026-11-05",
     124.99
+   ],
+   [
+    "2026-12-24",
+    87.0
    ]
   ],
-  "image": "https://product-cdn.alltricks.com/medium/231/339231/2339231/4352598.jpg"
+  "image": "https://product.alltricks.com/merch/231/339231/2339231/4352598.jpg"
  },
  "Alltricks:9b00eb122ff2": {
   "name": "Chaussures de Randonnée Hoka Kaha 3 GTX Rose Femme",
@@ -13902,7 +13910,7 @@
    ],
    [
     "2026-12-24",
-    132.0
+    131.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/854/34854/3034854/6694080.jpg"
@@ -17910,7 +17918,7 @@
    ],
    [
     "2026-12-24",
-    200.0
+    114.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/97/447097/2447097/4682740.jpg"
@@ -18274,7 +18282,7 @@
    ],
    [
     "2026-12-24",
-    132.0
+    130.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/8/641008/2641008/5321542.jpg"
@@ -18586,7 +18594,7 @@
    ],
    [
     "2026-12-24",
-    134.0
+    133.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/998/813998/2813998/5863357.jpg"
@@ -18686,7 +18694,7 @@
    ],
    [
     "2026-12-24",
-    146.0
+    145.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/5/829005/2829005/6108010.jpg"
@@ -18922,5 +18930,17 @@
    ]
   ],
   "image": "https://product.alltricks.com/merch/404/939404/2939404/6468170.jpg"
+ },
+ "Alltricks:37adc865e9e4": {
+  "name": "Chaussures de Trail Salomon Supercross 4 GTX Noir Homme",
+  "url": "https://www.alltricks.fr/F-11912-chaussures-running/P-2366926-chaussures_de_trail_salomon_supercross_4_gtx_noir_homme",
+  "shop": "Alltricks",
+  "points": [
+   [
+    "2026-12-24",
+    82.0
+   ]
+  ],
+  "image": "https://product.alltricks.com/merch/212/339212/2339212/4352485.jpg"
  }
 }
