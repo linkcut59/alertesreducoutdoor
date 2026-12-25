@@ -9418,7 +9418,7 @@
    ],
    [
     "2026-12-25",
-    113.0
+    106.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/189/199189/2199189/4125871.jpg"
@@ -14975,6 +14975,10 @@
    [
     "2026-12-24",
     106.0
+   ],
+   [
+    "2026-12-25",
+    106.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/807/812807/2812807/5859370.jpg"
@@ -15923,6 +15927,10 @@
    [
     "2026-12-24",
     131.0
+   ],
+   [
+    "2026-12-25",
+    130.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/133/936133/2936133/6322319.jpg"
@@ -18450,7 +18458,7 @@
    ],
    [
     "2026-12-25",
-    92.0
+    87.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/831/709831/2709831/5536720.jpg"
@@ -19050,5 +19058,17 @@
    ]
   ],
   "image": "https://product.alltricks.com/merch/212/339212/2339212/4352485.jpg"
+ },
+ "Alltricks:2575c85b5e6e": {
+  "name": "T-Shirt Running Salomon SHKout Core Noir Homme",
+  "url": "https://www.alltricks.fr/F-32744-textile-hauts/P-2978601-t_shirt_running_salomon_shkout_core_noir_homme",
+  "shop": "Alltricks",
+  "points": [
+   [
+    "2026-12-25",
+    31.99
+   ]
+  ],
+  "image": "https://product.alltricks.com/merch/14/829014/2829014/6081097.jpg"
  }
 }

@@ -11,8 +11,9 @@
   "pct": 40,
   "reason": "Prix habituel (30 j) : 191.50 €",
   "date": "2026-12-24T10:31+00:00",
-  "active": true,
-  "label": "Alltricks - Promos Salomon"
+  "active": false,
+  "label": "Alltricks - Promos Salomon",
+  "ended": "2026-12-25T10:42+00:00"
  },
  {
   "key": "Alltricks:1e0aac0746ed",
