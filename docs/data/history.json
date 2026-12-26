@@ -6622,7 +6622,7 @@
    ],
    [
     "2026-12-26",
-    115.0
+    114.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/133/447133/2447133/4683008.jpg"
@@ -6738,6 +6738,10 @@
    ],
    [
     "2026-12-20",
+    149.0
+   ],
+   [
+    "2026-12-26",
     149.0
    ]
   ],
@@ -9702,6 +9706,10 @@
    ],
    [
     "2026-12-25",
+    142.0
+   ],
+   [
+    "2026-12-26",
     142.0
    ]
   ],
@@ -14010,7 +14018,7 @@
    ],
    [
     "2026-12-26",
-    132.0
+    131.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/854/34854/3034854/6694080.jpg"
@@ -18070,7 +18078,7 @@
    ],
    [
     "2026-12-26",
-    120.0
+    114.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/97/447097/2447097/4682740.jpg"
@@ -18458,7 +18466,7 @@
    ],
    [
     "2026-12-26",
-    131.0
+    130.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/8/641008/2641008/5321542.jpg"
@@ -18898,7 +18906,7 @@
    ],
    [
     "2026-12-26",
-    148.0
+    146.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/5/829005/2829005/6108010.jpg"
@@ -19158,7 +19166,7 @@
    ],
    [
     "2026-12-26",
-    90.0
+    82.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/212/339212/2339212/4352485.jpg"
@@ -19178,5 +19186,53 @@
    ]
   ],
   "image": "https://product.alltricks.com/merch/14/829014/2829014/6081097.jpg"
+ },
+ "Alltricks:756505e3b7ae": {
+  "name": "Chaussures de Randonnée Salomon Quest 4 GTX Bleu Femme",
+  "url": "https://www.alltricks.fr/F-245939-chaussures-outdoor/P-2366547-chaussures_de_randonnee_salomon_quest_4_gtx_bleu_femme",
+  "shop": "Alltricks",
+  "points": [
+   [
+    "2026-12-26",
+    114.0
+   ]
+  ],
+  "image": "https://product.alltricks.com/merch/188/339188/2339188/6808497.jpg"
+ },
+ "Alltricks:a8215a2d6257": {
+  "name": "Chaussures de Randonnée Salomon X Ultra Pioneer Mid GTX Gris Bleu Femme",
+  "url": "https://www.alltricks.fr/F-245939-chaussures-outdoor/P-2489101-chaussures_de_randonnee_salomon_x_ultra_pioneer_mid_gtx_gris_bleu_femme",
+  "shop": "Alltricks",
+  "points": [
+   [
+    "2026-12-26",
+    91.0
+   ]
+  ],
+  "image": "https://product.alltricks.com/merch/105/447105/2447105/4682797.jpg"
+ },
+ "Alltricks:955737f11357": {
+  "name": "Chaussures Trail Salomon Speedcross 6 GTX Noir Femme",
+  "url": "https://www.alltricks.fr/F-11912-chaussures-running/P-2366957-chaussures_trail_salomon_speedcross_6_gtx_noir_femme",
+  "shop": "Alltricks",
+  "points": [
+   [
+    "2026-12-26",
+    92.0
+   ]
+  ],
+  "image": "https://product.alltricks.com/merch/245/339245/2339245/4352682.jpg"
+ },
+ "Alltricks:9c170bf2ad2c": {
+  "name": "Chaussures de Randonnée Salomon X Ultra 4 GTX Noir Bleu Femme",
+  "url": "https://www.alltricks.fr/F-245939-chaussures-outdoor/P-2055338-chaussures_de_randonnee_salomon_x_ultra_4_gtx_noir_bleu_femme",
+  "shop": "Alltricks",
+  "points": [
+   [
+    "2026-12-26",
+    91.0
+   ]
+  ],
+  "image": "https://product.alltricks.com/merch/129/199129/2199129/4041979.jpg"
  }
 }
