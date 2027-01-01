@@ -4567,9 +4567,13 @@
    [
     "2026-11-05",
     114.99
+   ],
+   [
+    "2027-01-01",
+    108.99
    ]
   ],
-  "image": "https://product-cdn.alltricks.com/medium/935/640935/2640935/5321116.jpg"
+  "image": "https://product.alltricks.com/merch/935/640935/2640935/5321116.jpg"
  },
  "Alltricks:ef14675af56b": {
   "name": "Chaussures de Randonnée Hoka Transport Hike GTX Noir Homme",
@@ -6663,6 +6667,10 @@
    [
     "2026-12-30",
     113.0
+   ],
+   [
+    "2027-01-01",
+    115.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/133/447133/2447133/4683008.jpg"
@@ -9386,7 +9394,7 @@
    ],
    [
     "2027-01-01",
-    159.0
+    156.0
    ]
   ],
   "image": "https://product.alltricks.com/merch/853/709853/2709853/5473693.jpg"
@@ -14679,9 +14687,13 @@
    [
     "2026-12-01",
     109.99
+   ],
+   [
+    "2027-01-01",
+    109.99
    ]
   ],
-  "image": "https://product-cdn.alltricks.com/merch/922/21922/3021922/6634735.jpg"
+  "image": "https://product.alltricks.com/merch/922/21922/3021922/6634735.jpg"
  },
  "Alltricks:62dcfad99028": {
   "name": "Chaussures Running Salomon Aero Glide 4 GRVL Noir Femme",
@@ -19894,5 +19906,17 @@
    ]
   ],
   "image": "https://product.alltricks.com/merch/129/199129/2199129/4041979.jpg"
+ },
+ "Alltricks:4ba5780db05e": {
+  "name": "Chaussures de Récupération Salomon Reelax Break 6.0 Noir Homme",
+  "url": "https://www.alltricks.fr/F-41486-chaussures-streetwear/P-2489053-chaussures_de_recuperation_salomon_reelax_break_6_0_noir_homme",
+  "shop": "Alltricks",
+  "points": [
+   [
+    "2027-01-01",
+    49.99
+   ]
+  ],
+  "image": "https://product.alltricks.com/merch/57/447057/2447057/4682470.jpg"
  }
 }
